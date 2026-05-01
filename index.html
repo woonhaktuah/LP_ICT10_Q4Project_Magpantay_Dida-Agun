@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:opsz,wght@17..18,400;17..18,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <title>10-Ruby Class Website</title>
+
+<style>
+body {
+    font-family: 'Google Sans', Arial;
+    margin: 0;
+    padding-top: 90px;
+    background: #e8e2c8;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    width: 100%;
+    background-color: #8b1a1a;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-logo {
+    height: 45px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 15px;
+    transition: opacity 0.2s;
+    display: inline-block;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+    text-decoration: underline;
+}
+
+.container {
+    color:#8b1a1a;
+    width: 80%;
+    margin: auto;
+    flex: 1;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+
+input {
+    width: 97.5%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.add-btn { background: #8b1a1a; }
+.show-btn { background: #8b1a1a; }
+
+footer {
+width: 100%;
+background-color: #8b1a1a;
+color: white;
+text-align: center;
+padding: 20px 0;
+margin-top: auto;
+    }
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+        <img src="myomon.png" class="navbar-logo">
+        10-Ruby Class Website
+    </a>
+
+    <div class="nav-links">
+        <a href="index.html">Classmates List</a>
+        <a href="attendance_tracker.html">Attendance Tracker</a>
+        <a href="class_activities.html">Class Activities</a>
+    </div>
+</nav>
+
+<div class="container">
+
+<h1>Classmates System</h1>
+
+<div class="card">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="section" placeholder="Grade & Section">
+    <input type="text" id="subject" placeholder="Favorite Subject">
+
+    <button class="add-btn" py-click="add_classmate">Add Classmate</button>
+    <button class="show-btn" py-click="show_list">Show List</button>
+</div>
+
+<div class="card" id="listSection">
+    <h3>Classmate List</h3>
+    <div id="output"></div>
+</div>
+
+</div>
+
+<footer>
+    &copy; 2026 Anika Magpantay & Sittie Dida-Agun
+</footer>
+
+<script type="py" src="main.py"></script>
+
+</body>
+</html>

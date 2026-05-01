@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:opsz,wght@17..18,400;17..18,700&display=swap" rel="stylesheet">
+    <title>Class Activities</title>
+    <style>
+        body {
+            font-family: 'Google Sans', Arial;
+            margin: 0;
+            padding-top: 90px;
+            background: #e8e2c8;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            width: 100%;
+            background-color: #8b1a1a;
+            padding: 10px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-sizing: border-box;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-weight: 700;
+            font-size: 20px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .navbar-logo {
+            height: 45px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 15px;
+            transition: opacity 0.2s;
+            display: inline-block;
+        }
+        
+        .nav-links a:hover {
+            opacity: 0.7;
+            text-decoration: underline;
+        }
+
+        .content {
+            width: 90%;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        h1 { 
+            margin-bottom: 40px; 
+            color: #8b1a1a;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            color:#8b1a1a;
+            border-radius: 8px;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .card h3 { margin: 10px 0 5px; font-size: 18px; }
+        .card p { margin: 0; color: #555; font-size: 14px; }
+
+        footer {
+            width: 100%;
+            background-color: #8b1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+        <img src="myomon.png" class="navbar-logo">
+        10-Ruby Class Website
+    </a>
+
+    <div class="nav-links">
+        <a href="index.html">Classmates List</a>
+        <a href="attendance_tracker.html">Attendance Tracker</a>
+        <a href="class_activities.html">Class Activities</a>
+    </div>
+</nav>
+
+<div class="content">
+    <h1>Highlights of Our 10-Ruby Journey</h1>
+    <div class="gallery">
+
+        <div class="card">
+            <img src="sabayang pagbigkas.JPG" alt="Activity">
+            <h3>February</h3>
+            <p>Sabayang Pagbigkas</p>
+        </div>
+
+        <div class="card">
+            <img src="intrams.jpeg" alt="Activity">
+            <h3>March</h3>
+            <p>Intramurals</p>
+        </div>
+
+        <div class="card">
+            <img src="teacher's day.png" alt="Activity">
+            <h3>October</h3>
+            <p>Teacher's Day</p>
+        </div>
+
+        <div class="card">
+            <img src="halloween.jpg" alt="Activity">
+            <h3>November</h3>
+            <p>Halloween</p>
+        </div>
+
+        <div class="card">
+            <img src="spillages.png" alt="Activity">
+            <h3>Everyday</h3>
+            <p>Spillages</p>
+        </div>
+
+        <div class="card">
+            <img src="bugbugan mode.png" alt="Activity">
+            <h3>Everyday</h3>
+            <p>Play Fights/Bugbugan Mode</p>
+        </div>
+
+        <div class="card">
+            <img src="sleeping.png" alt="Activity">
+            <h3>Everyday</h3>
+            <p>Sleeping</p>
+        </div>
+
+        <div class="card">
+            <img src="broken wall.png" alt="Activity">
+            <h3>March</h3>
+            <p>Broken wall</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Anika Magpantay & Sittie Dida-Agun
+</footer>
+
+</body>
+</html>
+```
